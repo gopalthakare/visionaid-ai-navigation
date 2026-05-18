@@ -62,23 +62,13 @@ The system uses a modern Next.js frontend combined with a YOLOv8-powered backend
 
 ---
 
-## 🧰 Skill Icons
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,react,nextjs,typescript,tailwind,fastapi,opencv,git,github,vscode" />
-
-</p>
-
----
-
 ## 📦 Installation
 
 ### Clone Repository
 
 ```bash
-git clone https://github.com/gopalthakare/VisionAid-AI-Navigation.git
-cd VisionAid-AI-Navigation
+git clone https://github.com/gopalthakare/visionaid-ai-navigation.git
+cd visionaid-ai-navigation
 ```
 
 ---
