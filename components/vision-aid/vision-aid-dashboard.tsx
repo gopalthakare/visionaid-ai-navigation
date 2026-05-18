@@ -127,7 +127,9 @@ export function VisionAidDashboard() {
 
   const [isRunning, setIsRunning] = useState(false);
   const [voiceEnabled, setVoiceEnabled] = useState(true);
-  const [backendUrl, setBackendUrl] = useState("http://localhost:8000");
+ const [backendUrl, setBackendUrl] = useState(
+  "https://visionaid-ai-navigation.onrender.com"
+);
   const [backendConnected, setBackendConnected] = useState(false);
   const [backendTesting, setBackendTesting] = useState(false);
 
